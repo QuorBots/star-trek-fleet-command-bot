@@ -2,7 +2,7 @@
 
 ## Sign in and finish the tutorial
 
-Open the emulator in MuMu Player, start Star Trek Fleet Command and sign in. On a new account, play the game's tutorial to its end first, which takes about 25 minutes and has you join an alliance. Until it ends, the game keeps menus hidden that QuorBots needs.
+Open the emulator in MuMu Player or LDPlayer, start Star Trek Fleet Command and sign in. On a new account, play the game's tutorial to its end first, which takes about 25 minutes and has you join an alliance. Until it ends, the game keeps menus hidden that QuorBots needs.
 
 ## Switch on Extended Zoom
 
